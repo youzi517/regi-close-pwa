@@ -1,13 +1,13 @@
 const CACHE_NAME = 'regi-close-cache-v273';
 const PRECACHE_ASSETS = [
-  '/',
-  '/?key=demo',
-  '/index.html',
-  '/manifest.json',
-  '/favicon.ico',
-  '/icon-192.png',
-  '/icon-512.png',
-  '/sortable.min.js'
+  './',
+  './?key=demo',
+  './index.html',
+  './manifest.json',
+  './favicon.ico',
+  './icon-192.png',
+  './icon-512.png',
+  './sortable.min.js'
 ];
 
 // インストール時: 必須アセットをプリキャッシュ（Chromeのオフライン要件クリア）
@@ -59,7 +59,7 @@ self.addEventListener('fetch', (event) => {
             return cachedResponse;
           }
           if (event.request.mode === 'navigate') {
-            return caches.match('/');
+            return caches.match('./');
           }
         });
       })
