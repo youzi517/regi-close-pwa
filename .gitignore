@@ -1,0 +1,6 @@
+# Ignore scratch and local files
+*.py
+*.xlsx
+.wrangler/
+node_modules/
+.DS_Store
