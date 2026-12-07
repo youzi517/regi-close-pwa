@@ -11,7 +11,7 @@
 - **本番URL**: `https://<prod-worker>.workers.dev/?key=<SECRET_KEY>`（公開版では伏せています）
 - **検証URL (DEV)**: `https://<dev-worker>.workers.dev/?key=<SECRET_KEY>`（公開版では伏せています）
 - **GitHub リポジトリ**: `https://github.com/youzi517/regi-close-pwa.git`（公開用リポジトリ）
-- **最新バージョン**: `v2.7.3` (2026年11月現在)
+- **最新バージョン**: `v2.9.5` (2026年12月現在)
 - **アクセス認証**: URL パラメータ `?key=demo`（実運用時は店舗固有の合言葉を設定） または LocalStorage に保存された合言葉キー
 
 ---
