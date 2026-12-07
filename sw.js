@@ -1,4 +1,4 @@
-const CACHE_NAME = 'regi-close-cache-v273';
+const CACHE_NAME = 'regi-close-cache-v295';
 const PRECACHE_ASSETS = [
   './',
   './?key=demo',
@@ -41,6 +41,8 @@ self.addEventListener('activate', (event) => {
 // 常にサーバーから最新を取得（キャッシュ事故ゼロ）。電波がないオフライン時のみキャッシュへフォールバック
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  // テスト用スナップショットは端末に残さない（キャッシュしない）
+  if (new URL(event.request.url).pathname.indexOf('/api/snapshot') === 0) return;
 
   event.respondWith(
     fetch(event.request)
